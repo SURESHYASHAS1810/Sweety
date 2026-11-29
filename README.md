@@ -10,9 +10,10 @@ Sweety is a small web app where a person with diabetes records up to **four bloo
 
 | Log in | Dashboard | Validation error |
 | --- | --- | --- |
-| `docs/screenshots/login.png` | `docs/screenshots/dashboard.png` | `docs/screenshots/error.png` |
+| `docs/screenshots/login.png` | `docs/screenshots/dashboard.png` | `docs/screenshots/lastmonth.png` |  
+| `docs/screenshots/monthly_chart.png` |  | `docs/screenshots/test_results.png`  |
 
-Demo recording: _paste link here_
+Demo recording: https://drive.google.com/file/d/1tzKrtTT5rKytwd4wPQT5vkcynm3UezvQ/view?usp=sharing
 
 ## Features
 
